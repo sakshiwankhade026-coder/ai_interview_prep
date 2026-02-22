@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile | AI Interview Prep</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <nav>
+    <img src="https://cdn.prod.website-files.com/63994dae1033718bee6949ce/642fac38589e8985320f5179_Square_IAI_Logo_512x512.png" alt="Logo" class="logo">
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="analytics.html">Analytics</a>
+      <a href="auth.html" onclick="logout()">Logout</a>
+    </div>
+  </nav>
+</header>
+
+<section class="profile-section">
+  <h1>Your Profile</h1>
+
+  <!-- Profile Card -->
+  <div class="profile-card" id="profileCard"></div>
+
+  <!-- Upload Input placed outside profileCard -->
+  <div style="text-align:center; margin-top:1rem;">
+    <input type="file" id="profilePicInput">
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>

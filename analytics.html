@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analytics | AI Interview Prep</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <nav>
+    <img src="https://cdn.prod.website-files.com/63994dae1033718bee6949ce/642fac38589e8985320f5179_Square_IAI_Logo_512x512.png" alt="Logo" class="logo">
+    <div class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="profile.html">Profile</a>
+    </div>
+  </nav>
+</header>
+
+<section class="analytics">
+  <h1>Performance Analytics</h1>
+  <canvas id="performanceChart" width="600" height="300"></canvas>
+</section>
+
+<script>
+new Chart(document.getElementById('performanceChart').getContext('2d'),{
+type:'line',
+data:{
+labels:['Week 1','Week 2','Week 3','Week 4'],
+datasets:[{
+label:'Score',
+data:[6,7,8,9],
+borderColor:'#2563EB',
+backgroundColor:'rgba(37,99,235,0.2)',
+fill:true,
+tension:0.4
+}]
+},
+options:{
+responsive:true,
+plugins:{legend:{display:false}},
+scales:{y:{beginAtZero:true,max:10}}
+}
+});
+</script>
+</body>
+</html>

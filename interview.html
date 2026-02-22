@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interview | AI Interview Prep</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<section class="interview-section">
+  <h1>Mock Interview</h1>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <div class="question-box">
+    <p id="question">Question will appear here...</p>
+    <input type="text" id="answer" placeholder="Type your answer">
+    <button id="nextBtn" class="btn-primary">Next</button>
+  </div>
+
+  <div id="result" class="result-box" style="display:none;">
+    <h2>Your Score: <span id="score">0</span>/10</h2>
+    <canvas id="scoreChart" width="400" height="200"></canvas>
+    <p id="feedback">Feedback will appear here...</p>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
